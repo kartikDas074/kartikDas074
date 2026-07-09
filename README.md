@@ -19,6 +19,60 @@
 - 🤝 Connect with me on **LinkedIn**: https://www.linkedin.com/in/meet-kartikdas/
 
 - 📫 Reach me at **kartikdas209774@gmail.com**
+
+## 🛠️ TECHNOLOGY STACK
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,python" />
+</p>
+
+---
+
+### ⚛️ Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+</p>
+
+---
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+---
+
+### 🗄️ Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+---
+
+### 🚀 Deployment & Version Control
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,git,github" />
+</p>
+
+---
+
+### 🎨 Design & Productivity
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,vscode" />
+</p>
+
+<img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+
+<img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Gemini-8E75FF?style=for-the-badge&logo=google-gemini&logoColor=white" />
 <!--
 **kartikDas074/kartikDas074** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

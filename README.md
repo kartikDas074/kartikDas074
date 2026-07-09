@@ -1,5 +1,24 @@
-## Hi there 👋
+<img width="1642" height="656" alt="Gemini_Generated_Image_fipx20fipx20fipx" src="https://github.com/user-attachments/assets/915d85be-444a-4c11-971f-fc06cd43ff8e" />
+<h1 align="center">Hi 👋, I'm Kartik Das</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=4F8EF7&center=true&vCenter=true&width=900&lines=Building+Scalable+Web+Applications;React+%7C+Next.js+%7C+Node.js;JavaScript+%7C+TypeScript;Always+Learning+New+Technologies;Open+to+Remote+Opportunities" />
+</p>
+- 👋 Hi, I'm Kartik Das
+
+- 💻 I'm a **Full Stack Developer** passionate about building scalable web applications.
+
+- 🚀 I mainly work with **React.js, Next.js, JavaScript, TypeScript, Tailwind CSS** for frontend development.
+
+- ⚙️ I build backend applications using **Node.js, Express.js, MongoDB, Mongoose, PostgreSQL, and Prisma**.
+
+- 🛠️ I'm currently learning **React Native, GraphQL, Docker, and AWS**.
+
+- 💬 Ask me about **React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Full Stack Development**.
+
+- 🤝 Connect with me on **LinkedIn**: https://www.linkedin.com/in/meet-kartikdas/
+
+- 📫 Reach me at **kartikdas209774@gmail.com**
 <!--
 **kartikDas074/kartikDas074** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

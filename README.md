@@ -1,9 +1,17 @@
 <img width="1642" height="656" alt="Gemini_Generated_Image_fipx20fipx20fipx" src="https://github.com/user-attachments/assets/915d85be-444a-4c11-971f-fc06cd43ff8e" />
+
+<br>
+
 <h1 align="center">Hi 👋, I'm Kartik Das</h1>
+
+<br>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=4F8EF7&center=true&vCenter=true&width=900&lines=Building+Scalable+Web+Applications;React+%7C+Next.js+%7C+Node.js;JavaScript+%7C+TypeScript;Always+Learning+New+Technologies;Open+to+Remote+Opportunities" />
 </p>
+
+<br>
+
 - 👋 Hi, I'm Kartik Das
 
 - 💻 I'm a **Full Stack Developer** passionate about building scalable web applications.
@@ -20,7 +28,12 @@
 
 - 📫 Reach me at **kartikdas209774@gmail.com**
 
+<br>
+<br>
+
 ## 🛠️ TECHNOLOGY STACK
+
+<br>
 
 ### 💻 Programming Languages
 
@@ -28,7 +41,11 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,python" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ### ⚛️ Frontend Development
 
@@ -36,7 +53,11 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ### ⚙️ Backend Development
 
@@ -44,7 +65,11 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ### 🗄️ Database
 
@@ -52,7 +77,11 @@
   <img src="https://skillicons.dev/icons?i=mongodb" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ### 🚀 Deployment & Version Control
 
@@ -60,7 +89,11 @@
   <img src="https://skillicons.dev/icons?i=vercel,git,github" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ### 🎨 Design & Productivity
 
@@ -68,13 +101,20 @@
   <img src="https://skillicons.dev/icons?i=figma,vscode" />
 </p>
 
+<br>
+
 <img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 
 <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
 
 <img src="https://img.shields.io/badge/Gemini-8E75FF?style=for-the-badge&logo=google-gemini&logoColor=white" />
 
+<br>
+<br>
+
 ## 🌐 Connect With Me
+
+<br>
 
 <p align="left">
 <a href="https://www.linkedin.com/in/meet-kartikdas/" target="_blank">
@@ -85,9 +125,13 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
+
+<br>
+<br>
+
 <h2 align="left">📊 Relevant GitHub Statistics</h2>
 
-
+<br>
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=kartikDas074&theme=github-dark-blue&hide_border=true" />
